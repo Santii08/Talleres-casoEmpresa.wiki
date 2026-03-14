@@ -149,12 +149,12 @@ En 2025 se observa una consolidación del modelo híbrido. No existe una respues
 
 | Criterio | On-Premise | Cloud Pública | Híbrida |
 |---|---|---|---|
-| Datos sensibles / regulación | ✅ Recomendado | ⚠️ Depende | ✅ Recomendado |
-| Escalabilidad variable | ❌ Limitada | ✅ Alta | ✅ Alta |
-| Control total del sistema | ✅ Total | ❌ Limitado | ⚠️ Parcial |
+| Datos sensibles / regulación |  Recomendado |  Depende |  Recomendado |
+| Escalabilidad variable |  Limitada |  Alta |  Alta |
+| Control total del sistema |  Total |  Limitado |  Parcial |
 | Inversión inicial | Alta (CAPEX) | Baja (OPEX) | Media |
-| Aplicaciones legacy | ✅ Compatible | ❌ Requiere migración | ✅ Compatible |
-| Continuidad ante desastres | ⚠️ Costosa | ✅ Facilitada | ✅ Facilitada |
+| Aplicaciones legacy |  Compatible |  Requiere migración |  Compatible |
+| Continuidad ante desastres |  Costosa |  Facilitada |  Facilitada |
 
 Empresas altamente reguladas, como instituciones financieras o gubernamentales, pueden utilizar la nube híbrida para mantener datos sensibles en sus instalaciones locales mientras aprovechan la nube para servicios menos críticos, cumpliendo así con regulaciones y manteniendo mayor control sobre los datos confidenciales (ANCO, 2024).
 
