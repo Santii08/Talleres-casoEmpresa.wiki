@@ -143,6 +143,70 @@ On-Premise significa que la organización ejecuta y gestiona todos sus recursos 
 Cloud pública (IaaS, PaaS, SaaS) es el modelo donde los recursos se consumen bajo demanda a través de proveedores como AWS, Azure o Google Cloud. La IaaS permite a los usuarios escalar y reducir recursos en función de las necesidades, disminuyendo la necesidad de hacer elevados gastos de capital iniciales. [IBM](https://www.ibm.com/mx-es/think/topics/hybrid-cloud-architecture) Su principal ventaja es la elasticidad; su principal riesgo es la dependencia del proveedor y el posible "vendor lock-in".
 Nube híbrida combina ambos mundos. La nube híbrida es un modelo donde conviven nube pública e infraestructura privada con integración operativa: conectividad, identidad, seguridad, observabilidad y procesos. No es solo "tener cosas en dos sitios", sino gestionarlo como un sistema único.
 
+### 6.2 ¿Cuándo usar cada modelo?
+
+En 2025 se observa una consolidación del modelo híbrido. No existe una respuesta universal: solo existe la respuesta correcta para cada contexto (ITDO, 2025). La siguiente tabla resume los criterios de decisión:
+
+| Criterio | On-Premise | Cloud Pública | Híbrida |
+|---|---|---|---|
+| Datos sensibles / regulación | ✅ Recomendado | ⚠️ Depende | ✅ Recomendado |
+| Escalabilidad variable | ❌ Limitada | ✅ Alta | ✅ Alta |
+| Control total del sistema | ✅ Total | ❌ Limitado | ⚠️ Parcial |
+| Inversión inicial | Alta (CAPEX) | Baja (OPEX) | Media |
+| Aplicaciones legacy | ✅ Compatible | ❌ Requiere migración | ✅ Compatible |
+| Continuidad ante desastres | ⚠️ Costosa | ✅ Facilitada | ✅ Facilitada |
+
+Empresas altamente reguladas, como instituciones financieras o gubernamentales, pueden utilizar la nube híbrida para mantener datos sensibles en sus instalaciones locales mientras aprovechan la nube para servicios menos críticos, cumpliendo así con regulaciones y manteniendo mayor control sobre los datos confidenciales (ANCO, 2024).
+
+---
+
+### 6.3 Buenas prácticas consolidadas (2024–2025)
+
+**1. Diseñar por requisitos, no por tendencia**
+
+La nube híbrida funciona cuando el diseño se hace por requisitos (datos, riesgo, latencia, coste), no por moda. El primer paso siempre es auditar el entorno actual antes de decidir el modelo (The Silk Road Cloud, 2025).
+
+**2. Seguridad con modelo Zero Trust**
+
+El modelo Zero Trust (confianza cero) es clave en entornos híbridos, asegurando que cada usuario y dispositivo se autentique antes de acceder a recursos sensibles. Las organizaciones deben implementar autenticación multifactor (MFA) y políticas de privilegios mínimos para reducir riesgos de accesos no autorizados (ASNET, 2025).
+
+**3. Observabilidad unificada**
+
+En entornos distribuidos, la visibilidad es crítica. Las buenas prácticas actuales apuntan a integrar logs, métricas y trazas en un solo panel de control, evitando los "puntos ciegos" que aparecen cuando cada entorno se monitorea de forma independiente (Grupo Castilla, 2025).
+
+**4. Recuperación ante desastres (DR) desde el diseño**
+
+Una arquitectura híbrida permite almacenar aplicaciones de datos críticos en varios entornos, garantizando disponibilidad mejorada y tiempos de inactividad mínimos (Veeam, 2025). El DR no debe ser una capa que se agrega después, sino un requisito de diseño desde el inicio.
+
+**5. Gobernanza y etiquetado de recursos**
+
+Se recomienda el etiquetado (*tags*) obligatorio por equipo, proyecto y entorno, así como el apagado automático de recursos no productivos fuera de horario. Sin gobernanza, la nube híbrida termina siendo dos problemas en lugar de una solución (The Silk Road Cloud, 2025).
+
+**6. Evitar la dependencia de conocimiento tácito**
+
+Lo que muchas organizaciones están implementando actualmente es la formación de equipos en infraestructura como código (*Infrastructure as Code*), la creación de equipos de plataforma, y la recuperación del control técnico mediante automatización documentada (ITDO, 2025).
+
+**7. Conectividad y redundancia de red**
+
+Una red mal pensada con conectividad única sin redundancia equivale a una caída segura. Las buenas prácticas incluyen VPN, redes virtuales segmentadas y múltiples rutas de acceso entre entornos.
+
+---
+
+### 6.4 Aplicación al sistema analizado
+
+Llevando estas prácticas al sistema de encuestas académicas de la Universidad de La Sabana, el diagnóstico toma una dimensión adicional.
+
+El sistema actual es esencialmente **on-premise manual**: todas las herramientas existen (Teams, SharePoint, correo), pero no están integradas ni gobernadas como un sistema. El estado TO-BE no requiere migrar a una arquitectura cloud compleja; requiere aplicar los principios de la **nube híbrida institucional** que ya está disponible en el ecosistema Microsoft 365:
+
+- **Automatización de flujos** (Power Automate) como sustituto de la integración manual entre sistemas, aplicando el principio de infraestructura como código para procesos repetibles.
+- **SharePoint como capa de datos compartida** con acceso por rol para directores, eliminando el Excel como canal de distribución y resolviendo las debilidades DT-01, DT-02 y DT-05.
+- **Teams con bots o flujos automáticos** para los recordatorios, aplicando el principio de "no intervención manual en procesos repetibles" e implementando la oportunidad OM-03.
+- **Power BI como capa de observabilidad**, equivalente al principio de dashboard centralizado y monitoreo unificado, materializando la oportunidad OM-06.
+
+En síntesis, la brecha del sistema no está en la ausencia de infraestructura, sino en la ausencia de integración y automatización entre componentes que ya existen — lo cual es precisamente el problema que las buenas prácticas de arquitectura híbrida están diseñadas para resolver.
+
+---
+
 ## Referencias
  
 Chen, P. P.-S. (1976). The entity-relationship model — Toward a unified view of data. *ACM Transactions on Database Systems, 1*(1), 9–36. https://doi.org/10.1145/320434.320440
