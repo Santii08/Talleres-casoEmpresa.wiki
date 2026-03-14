@@ -139,9 +139,11 @@ La transformación hacia el TO-BE no requiere reemplazar las herramientas existe
 ---
 ## 6. Investigación
 
-On-Premise significa que la organización ejecuta y gestiona todos sus recursos (servidores, almacenamiento, redes) en su propia infraestructura física. Ofrece máximo control sobre los datos, pero implica una alta inversión inicial de capital (CAPEX) y requiere personal técnico especializado para su mantenimiento.
-Cloud pública (IaaS, PaaS, SaaS) es el modelo donde los recursos se consumen bajo demanda a través de proveedores como AWS, Azure o Google Cloud. La IaaS permite a los usuarios escalar y reducir recursos en función de las necesidades, disminuyendo la necesidad de hacer elevados gastos de capital iniciales. [IBM](https://www.ibm.com/mx-es/think/topics/hybrid-cloud-architecture) Su principal ventaja es la elasticidad; su principal riesgo es la dependencia del proveedor y el posible "vendor lock-in".
-Nube híbrida combina ambos mundos. La nube híbrida es un modelo donde conviven nube pública e infraestructura privada con integración operativa: conectividad, identidad, seguridad, observabilidad y procesos. No es solo "tener cosas en dos sitios", sino gestionarlo como un sistema único.
+**On-Premise** significa que la organización ejecuta y gestiona todos sus recursos (servidores, almacenamiento, redes) en su propia infraestructura física. Ofrece máximo control sobre los datos, pero implica una alta inversión inicial de capital (CAPEX) y requiere personal técnico especializado para su mantenimiento.
+
+**Cloud pública** (IaaS, PaaS, SaaS) es el modelo donde los recursos se consumen bajo demanda a través de proveedores como AWS, Azure o Google Cloud. La IaaS permite a los usuarios escalar y reducir recursos en función de las necesidades, disminuyendo la necesidad de hacer elevados gastos de capital iniciales. [IBM](https://www.ibm.com/mx-es/think/topics/hybrid-cloud-architecture) Su principal ventaja es la elasticidad; su principal riesgo es la dependencia del proveedor y el posible "vendor lock-in".
+
+**Nube híbrida** combina ambos mundos. La nube híbrida es un modelo donde conviven nube pública e infraestructura privada con integración operativa: conectividad, identidad, seguridad, observabilidad y procesos. No es solo "tener cosas en dos sitios", sino gestionarlo como un sistema único.
 
 ### 6.2 ¿Cuándo usar cada modelo?
 
