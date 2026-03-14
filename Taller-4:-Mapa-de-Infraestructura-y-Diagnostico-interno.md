@@ -120,13 +120,13 @@ Crear un dashboard centralizado (Power BI, SharePoint o similar) que muestre a l
  
 | ID | Problema / Oportunidad | Impacto | Esfuerzo | Prioridad |
 |---|---|---|---|---|
-| CB-01 + OM-01 | Segmentación automática en Proveedor | Alto | Medio | 🔴 Alta |
-| CB-03 + OM-03 | Automatización de recordatorios | Alto | Bajo | 🔴 Alta |
-| CB-04 + OM-02 | API Proveedor → Teams/Email | Alto | Alto | 🟡 Media |
-| DT-02 + OM-05 | Registro de confirmaciones | Medio | Bajo | 🟡 Media |
-| DT-04 + OM-04 | Portal de consulta para Directores | Medio | Alto | 🟢 Baja |
-| DT-06 | Documentar el proceso técnico | Medio | Bajo | 🟡 Media |
-| OM-06 | Dashboard de estado centralizado | Medio | Alto | 🟢 Baja |
+| CB-01 + OM-01 | Segmentación automática en Proveedor | Alto | Medio |  Alta |
+| CB-03 + OM-03 | Automatización de recordatorios | Alto | Bajo |  Alta |
+| CB-04 + OM-02 | API Proveedor → Teams/Email | Alto | Alto |  Media |
+| DT-02 + OM-05 | Registro de confirmaciones | Medio | Bajo |  Media |
+| DT-04 + OM-04 | Portal de consulta para Directores | Medio | Alto |  Baja |
+| DT-06 | Documentar el proceso técnico | Medio | Bajo |  Media |
+| OM-06 | Dashboard de estado centralizado | Medio | Alto |  Baja |
  
 ---
  
