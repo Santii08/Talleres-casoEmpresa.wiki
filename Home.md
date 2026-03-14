@@ -1,6 +1,6 @@
 # Sistema de Gestión de Encuestas Académicas
 
-📘 AREM — Arquitectura Empresarial · 🏛 Universidad de La Sabana · 📅 2025
+ AREM — Arquitectura Empresarial ·  Universidad de La Sabana ·  2025
 
 **Autores:**
 - Daniel Santiago Ramírez Chinchilla
