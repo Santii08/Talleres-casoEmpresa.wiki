@@ -18,7 +18,8 @@ El sistema analizado no es un sistema tecnológico centralizado, sino un **proce
 ## 2. Mapa de Infraestructura Tecnológica
 
  
-<img width="1152" height="651" alt="image" src="https://github.com/user-attachments/assets/f855525d-0e4b-46dc-be0d-05625b4278a8" />
+![Caso cliente Arquitectura empresarial](https://github.com/user-attachments/assets/8f4e8dfe-e11c-4d4d-9d0c-f2252a8ee6d0)
+
 
 
 anexo del link: https://miro.com/app/board/uXjVGxmCZCk=/?share_link_id=314256743289
