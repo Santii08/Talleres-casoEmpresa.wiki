@@ -204,6 +204,7 @@ En entornos cloud y híbridos, el coste es una variable de arquitectura, no solo
 ### 10. Separación de entornos y gestión del ciclo de vida
 
 Toda arquitectura robusta, independientemente del modelo de despliegue, debe distinguir claramente entre entornos de desarrollo, pruebas, staging y producción, con controles de promoción entre ellos. En cloud, esto se implementa mediante cuentas o proyectos separados por entorno. En on-premise, mediante segmentación de red y políticas de acceso diferenciadas. La mezcla de entornos en la misma infraestructura sin controles claros es una de las causas más frecuentes de incidentes en producción y de dificultades en auditorías de seguridad y cumplimiento normativo.
+
 ---
 
 ### 6.4 Aplicación al sistema analizado
