@@ -163,36 +163,47 @@ Empresas altamente reguladas, como instituciones financieras o gubernamentales, 
 
 ---
 
-### 6.3 Buenas prácticas consolidadas (2024–2025)
+## 6.3 Buenas prácticas consolidadas (2024–2025)
 
-**1. Diseñar por requisitos, no por tendencia**
+### 1. Diseñar por requisitos, no por tendencia
 
-La nube híbrida funciona cuando el diseño se hace por requisitos (datos, riesgo, latencia, coste), no por moda. El primer paso siempre es auditar el entorno actual antes de decidir el modelo (The Silk Road Cloud, 2025).
+La nube híbrida funciona cuando el diseño se hace por requisitos (datos, riesgo, latencia, coste), no por moda. El primer paso siempre es auditar el entorno actual antes de decidir el modelo (The Silk Road Cloud, 2025). En arquitecturas on-premise, esto implica evaluar el ciclo de vida del hardware y los costes de mantenimiento antes de comprometer inversión en equipos físicos. Para entornos cloud, significa mapear los patrones de acceso y consumo antes de elegir el proveedor o el modelo de servicio (IaaS, PaaS, SaaS).
 
-**2. Seguridad con modelo Zero Trust**
+### 2. Seguridad con modelo Zero Trust
 
-El modelo Zero Trust (confianza cero) es clave en entornos híbridos, asegurando que cada usuario y dispositivo se autentique antes de acceder a recursos sensibles. Las organizaciones deben implementar autenticación multifactor (MFA) y políticas de privilegios mínimos para reducir riesgos de accesos no autorizados (ASNET, 2025).
+El modelo Zero Trust (confianza cero) es clave en entornos híbridos, asegurando que cada usuario y dispositivo se autentique antes de acceder a recursos sensibles. Las organizaciones deben implementar autenticación multifactor (MFA) y políticas de privilegios mínimos para reducir riesgos de accesos no autorizados (ASNET, 2025). En entornos on-premise, esto se complementa con segmentación de red mediante VLANs y firewalls perimetrales. En la nube, el modelo se refuerza con grupos de seguridad, políticas IAM granulares y cifrado en tránsito y en reposo como estándar no negociable.
 
-**3. Observabilidad unificada**
+### 3. Observabilidad unificada
 
-En entornos distribuidos, la visibilidad es crítica. Las buenas prácticas actuales apuntan a integrar logs, métricas y trazas en un solo panel de control, evitando los "puntos ciegos" que aparecen cuando cada entorno se monitorea de forma independiente (Grupo Castilla, 2025).
+En entornos distribuidos, la visibilidad es crítica. Las buenas prácticas actuales apuntan a integrar logs, métricas y trazas en un solo panel de control, evitando los "puntos ciegos" que aparecen cuando cada entorno se monitorea de forma independiente (Grupo Castilla, 2025). La observabilidad debe cubrir los tres pilares: métricas de infraestructura (CPU, RAM, red), trazabilidad distribuida entre servicios (tracing) y agregación centralizada de logs. Herramientas como Prometheus, Grafana, OpenTelemetry y ELK Stack son referencias consolidadas para lograrlo tanto en cloud como en entornos híbridos.
 
-**4. Recuperación ante desastres (DR) desde el diseño**
+### 4. Recuperación ante desastres (DR) desde el diseño
 
-Una arquitectura híbrida permite almacenar aplicaciones de datos críticos en varios entornos, garantizando disponibilidad mejorada y tiempos de inactividad mínimos (Veeam, 2025). El DR no debe ser una capa que se agrega después, sino un requisito de diseño desde el inicio.
+Una arquitectura híbrida permite almacenar aplicaciones de datos críticos en varios entornos, garantizando disponibilidad mejorada y tiempos de inactividad mínimos (Veeam, 2025). El DR no debe ser una capa que se agrega después, sino un requisito de diseño desde el inicio. Las buenas prácticas distinguen entre RTO (Recovery Time Objective) y RPO (Recovery Point Objective) como métricas de diseño concretas. En entornos on-premise, el DR implica replicación hacia un sitio secundario o hacia la nube. En cloud, se apoya en estrategias multi-región y snapshots automatizados. El plan debe probarse periódicamente mediante simulacros de fallo, no solo documentarse.
 
-**5. Gobernanza y etiquetado de recursos**
+### 5. Gobernanza y etiquetado de recursos
 
-Se recomienda el etiquetado (*tags*) obligatorio por equipo, proyecto y entorno, así como el apagado automático de recursos no productivos fuera de horario. Sin gobernanza, la nube híbrida termina siendo dos problemas en lugar de una solución (The Silk Road Cloud, 2025).
+Se recomienda el etiquetado (tags) obligatorio por equipo, proyecto y entorno, así como el apagado automático de recursos no productivos fuera de horario. Sin gobernanza, la nube híbrida termina siendo dos problemas en lugar de una solución (The Silk Road Cloud, 2025). En entornos cloud, la gobernanza incluye políticas de gasto (budgets y alertas de costes), control de regiones habilitadas y auditoría de recursos huérfanos. En on-premise, equivale a inventarios actualizados, CMDB (Configuration Management Database) y control de cambios formal. La combinación de ambos en entornos híbridos exige una capa de gestión unificada, como Azure Arc, Google Anthos o AWS Outposts.
 
-**6. Evitar la dependencia de conocimiento tácito**
+### 6. Evitar la dependencia de conocimiento tácito
 
-Lo que muchas organizaciones están implementando actualmente es la formación de equipos en infraestructura como código (*Infrastructure as Code*), la creación de equipos de plataforma, y la recuperación del control técnico mediante automatización documentada (ITDO, 2025).
+Lo que muchas organizaciones están implementando actualmente es la formación de equipos en infraestructura como código (Infrastructure as Code), la creación de equipos de plataforma, y la recuperación del control técnico mediante automatización documentada (ITDO, 2025). IaC con herramientas como Terraform, Ansible o Pulumi permite que la infraestructura sea reproducible, versionada y auditable, independientemente de si el entorno es cloud, on-premise o híbrido. Complementariamente, los runbooks operativos y la documentación de arquitectura como código (Architecture Decision Records) reducen la dependencia de personas específicas y facilitan la incorporación de nuevos miembros al equipo.
 
-**7. Conectividad y redundancia de red**
+### 7. Conectividad y redundancia de red
 
-Una red mal pensada con conectividad única sin redundancia equivale a una caída segura. Las buenas prácticas incluyen VPN, redes virtuales segmentadas y múltiples rutas de acceso entre entornos.
+Una red mal pensada con conectividad única sin redundancia equivale a una caída segura. Las buenas prácticas incluyen VPN, redes virtuales segmentadas y múltiples rutas de acceso entre entornos. En arquitecturas on-premise, esto se traduce en enlaces WAN redundantes con distintos proveedores de internet y protocolos de enrutamiento dinámico (BGP) para failover automático. En entornos cloud, se recomienda el uso de conexiones dedicadas como AWS Direct Connect o Azure ExpressRoute para tráfico crítico, complementadas con VPN como ruta de respaldo. En modelos híbridos, la topología hub-and-spoke con VPN site-to-site es una práctica extendida, aunque debe acompañarse de monitoreo activo de los túneles y pruebas periódicas de conmutación.
 
+### 8. Inmutabilidad y despliegues reproducibles
+
+Una práctica consolidada en arquitecturas cloud-native, con creciente adopción en entornos híbridos, es el principio de infraestructura inmutable: en lugar de modificar servidores en producción, se reemplaza la instancia completa por una nueva imagen validada. Esto elimina la deriva de configuración (configuration drift), reduce errores introducidos por parches manuales y garantiza que el entorno de producción siempre corresponde exactamente a lo que fue probado. Herramientas como Packer para construcción de imágenes y pipelines de CI/CD para despliegue automatizado son los habilitadores técnicos de esta práctica.
+
+### 9. Optimización continua de costes (FinOps)
+
+En entornos cloud y híbridos, el coste es una variable de arquitectura, no solo financiera. La disciplina FinOps establece que los equipos de ingeniería deben tener visibilidad del gasto en tiempo real y responsabilidad sobre la eficiencia de los recursos que consumen (FinOps Foundation, 2024). Las prácticas concretas incluyen el uso de instancias reservadas o savings plans para cargas predecibles, instancias spot o preemptibles para cargas tolerantes a interrupciones, y revisiones periódicas de recursos infrautilizados. En on-premise, el equivalente es la gestión del ciclo de vida del hardware y la virtualización eficiente mediante hipervisores como VMware o Proxmox.
+
+### 10. Separación de entornos y gestión del ciclo de vida
+
+Toda arquitectura robusta, independientemente del modelo de despliegue, debe distinguir claramente entre entornos de desarrollo, pruebas, staging y producción, con controles de promoción entre ellos. En cloud, esto se implementa mediante cuentas o proyectos separados por entorno. En on-premise, mediante segmentación de red y políticas de acceso diferenciadas. La mezcla de entornos en la misma infraestructura sin controles claros es una de las causas más frecuentes de incidentes en producción y de dificultades en auditorías de seguridad y cumplimiento normativo.
 ---
 
 ### 6.4 Aplicación al sistema analizado
