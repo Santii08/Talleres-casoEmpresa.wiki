@@ -227,6 +227,8 @@ En síntesis, la brecha del sistema no está en la ausencia de infraestructura, 
 Chen, P. P.-S. (1976). The entity-relationship model — Toward a unified view of data. *ACM Transactions on Database Systems, 1*(1), 9–36. https://doi.org/10.1145/320434.320440
  
 The Open Group. (2022). *TOGAF Standard, Version 10*. https://www.opengroup.org/togaf
+
+FinOps Foundation. (2024). FinOps framework. https://www.finops.org/framework
  
 Microsoft. (2025). *Microsoft Teams — Automatización y Power Automate*. https://learn.microsoft.com/microsoft-teams
  
