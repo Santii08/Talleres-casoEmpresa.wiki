@@ -259,7 +259,7 @@ Porque en esa etapa los datos personales de todos los programas están simultán
 
 Porque el Denial of Service sobre Microsoft Forms afecta la etapa de recolección de respuestas, que operativamente ocurre después de que los recordatorios son enviados. No es una amenaza sobre la distribución del informe sino sobre la disponibilidad del canal de respuesta. Se ubica al final porque su impacto se manifiesta en el cierre del ciclo: si Forms colapsa, las respuestas no se registran y el reporte que Johanna recibirá del proveedor estará incompleto, afectando todo lo que viene después.
  
-**¿Por qué el flujo termina con trazabilidad y no con la entrega?**
+¿Por qué el flujo termina con trazabilidad y no con la entrega?
 
 Porque sin confirmación formal de recepción, el proceso no tiene cierre técnico verificable. El flujo termina con el log de acceso y la confirmación de Purview para reflejar que la entrega del informe no es el fin del proceso de seguridad: el fin es poder demostrar, ante cualquier auditoría o disputa, que cada actor recibió exactamente lo que le correspondía y nada más. Esto conecta directamente con la amenaza U3 (Repudiation) y con el cumplimiento de la Ley 1581.
 
