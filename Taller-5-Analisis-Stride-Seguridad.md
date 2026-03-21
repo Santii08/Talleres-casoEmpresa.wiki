@@ -7,18 +7,16 @@
 **Curso:** AREM — Arquitectura Empresarial · Universidad de La Sabana  
 **Año:** 2025
  
----
-[Analisis Stride Seguridad-Caso de cliente.xlsx](https://github.com/user-attachments/files/26153497/Analisis.Stride.Seguridad-Caso.de.cliente.xlsx)
----
 
 ## 1. Introducción
  
 El presente informe documenta el análisis de seguridad realizado sobre el proceso de gestión de encuestas académicas de la Universidad de La Sabana, utilizando la metodología **STRIDE** (Spoofing, Tampering, Repudiation, Information Disclosure, Denial of Service, Elevation of Privilege). Este marco fue desarrollado por Microsoft como herramienta de modelado de amenazas y permite identificar sistemáticamente los riesgos de seguridad asociados a cada componente de un sistema de información.
  
 El análisis se realizó sobre el proceso real del cliente, identificando seis amenazas concretas sobre los activos tecnológicos involucrados: el sistema de distribución de informes (SharePoint/OneDrive), el canal de transferencia con el proveedor externo, el registro del proceso, el repositorio de respuestas, el formulario Microsoft Forms y la gestión de permisos por programa. Adicionalmente, se presentan las buenas prácticas de seguridad aplicables al sector educativo colombiano.
- 
----
-[Analisis Stride Seguridad-Caso de cliente.xlsx](https://github.com/user-attachments/files/26153493/Analisis.Stride.Seguridad-Caso.de.cliente.xlsx)
+
+--- 
+[Analisis Stride Seguridad-Caso de cliente.xlsx](https://github.com/user-attachments/files/26153502/Analisis.Stride.Seguridad-Caso.de.cliente.xlsx)
+
 ---
 ## 2. Análisis STRIDE — Amenazas Identificadas
  
