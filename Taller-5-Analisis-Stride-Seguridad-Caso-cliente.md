@@ -26,7 +26,7 @@ El análisis se realizó sobre el proceso real del cliente, identificando seis a
  
 **Impacto:** violación de confidencialidad entre programas, incumplimiento de política institucional y exposición de datos de percepción de estudiantes y docentes.
  
-**Nivel de riesgo:** 🔴 **Alto** (Impacto: Alta · Probabilidad: Alta)
+**Nivel de riesgo:** **Alto** (Impacto: Alta · Probabilidad: Alta)
  
 **Controles existentes:** distribución de informes por email estándar con enlaces directos sin token de sesión.
  
