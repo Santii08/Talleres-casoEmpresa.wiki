@@ -8,7 +8,8 @@
 **Año:** 2025
  
 ---
-[Analisis Stride Seguridad-Caso de cliente.xlsx](https://github.com/user-attachments/files/26153494/Analisis.Stride.Seguridad-Caso.de.cliente.xlsx)
+[Analisis Stride Seguridad-Caso de cliente.xlsx](https://github.com/user-attachments/files/26153497/Analisis.Stride.Seguridad-Caso.de.cliente.xlsx)
+
 --
 ## 1. Introducción
  
