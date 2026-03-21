@@ -244,20 +244,27 @@ El siguiente flujo representa el recorrido de los datos a través del proceso de
 El flujo no es arbitrario — refleja directamente la estructura del proceso real levantado con Johanna y las amenazas identificadas en el análisis STRIDE. A continuación se explica por qué cada etapa queda ubicada donde está y por qué los controles se asignan en ese orden.
  
 **¿Por qué el flujo inicia en el Proveedor y no en la Directiva?**
+
 Porque el origen del dato es externo a la institución. El reporte consolidado se genera fuera del ecosistema de control de Unisabana, lo que significa que cualquier compromiso de seguridad antes de que el archivo llegue a Johanna no puede ser detectado ni corregido internamente. Por eso U2 (Tampering) y U3 (Repudiation) se ubican en las primeras dos etapas: son las amenazas más difíciles de controlar porque ocurren en la frontera entre el sistema institucional y el proveedor externo.
  
 **¿Por qué SharePoint concentra tres amenazas (U1, U4, U6)?**
+
 Porque es el único nodo del proceso donde convergen todos los actores simultáneamente: la Directiva escribe, los Directores leen y el proveedor eventualmente accede. Cuando un componente es punto de paso obligatorio para múltiples actores con distintos niveles de privilegio, la superficie de ataque se multiplica. U1 surge porque cualquiera con el enlace puede acceder sin autenticación fuerte; U4 porque los permisos generales exponen datos de un programa a otro; y U6 porque el rol de gestor de Johanna no está separado del rol de visualizador. Los tres se resuelven de forma coordinada con RBAC más MFA porque comparten la misma causa raíz: gestión de identidades y accesos insuficiente.
  
 **¿Por qué el filtrado manual genera U4?**
+
 Porque en esa etapa los datos personales de todos los programas están simultáneamente en manos de una sola persona y en un único archivo sin anonimizar. Si ese archivo se almacena sin los permisos adecuados o se envía al proveedor sin anonimización previa, cualquier acceso no autorizado expone datos de toda la comunidad universitaria. El control de anonimización se ubica precisamente aquí porque es el último momento en que la Directiva tiene control total sobre los datos antes de que pasen al almacenamiento compartido.
  
 **¿Por qué U5 aparece al final del flujo y no al principio?**
+
 Porque el Denial of Service sobre Microsoft Forms afecta la etapa de recolección de respuestas, que operativamente ocurre después de que los recordatorios son enviados. No es una amenaza sobre la distribución del informe sino sobre la disponibilidad del canal de respuesta. Se ubica al final porque su impacto se manifiesta en el cierre del ciclo: si Forms colapsa, las respuestas no se registran y el reporte que Johanna recibirá del proveedor estará incompleto, afectando todo lo que viene después.
  
 **¿Por qué el flujo termina con trazabilidad y no con la entrega?**
+
 Porque sin confirmación formal de recepción, el proceso no tiene cierre técnico verificable. El flujo termina con el log de acceso y la confirmación de Purview para reflejar que la entrega del informe no es el fin del proceso de seguridad: el fin es poder demostrar, ante cualquier auditoría o disputa, que cada actor recibió exactamente lo que le correspondía y nada más. Esto conecta directamente con la amenaza U3 (Repudiation) y con el cumplimiento de la Ley 1581.
+
 ---
+
 ## 8. Conclusión
  
 El análisis STRIDE revela que el proceso de gestión de encuestas académicas de la Universidad de La Sabana presenta **tres amenazas de riesgo alto** (U1, U2, U4) que requieren atención inmediata, principalmente relacionadas con el control de acceso a los informes, la integridad de las transferencias con el proveedor externo y la exposición de datos personales de la comunidad universitaria.
