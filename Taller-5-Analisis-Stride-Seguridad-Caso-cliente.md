@@ -219,15 +219,15 @@ El eslabón más débil ante un ataque informático es el ser humano. La concien
  
 | Prioridad | Acción | Amenaza que mitiga | Responsable | Plazo sugerido |
 |---|---|---|---|---|
-| 🔴 1 | Implementar SSO + MFA en SharePoint | U1, U6 | Área TI Unisabana | Corto (1-2 meses) |
-| 🔴 2 | Configurar permisos RBAC granulares por programa | U1, U6 | Área TI Unisabana | Corto (1-2 meses) |
-| 🔴 3 | Anonimizar datos antes de enviar al proveedor | U4 | Johanna / Área TI | Corto (1 mes) |
-| 🔴 4 | Firmar contrato de confidencialidad con proveedor | U2, U4 | Johanna / Jurídica | Corto (1 mes) |
-| 🟠 5 | Activar Microsoft Purview Audit (logs de acceso) | U3, U4, U6 | Área TI Unisabana | Medio (2-3 meses) |
-| 🟠 6 | Implementar hash SHA-256 para transferencias | U2, U3 | Área TI / Johanna | Medio (2-3 meses) |
-| 🟡 7 | Escalonar envíos de encuesta por grupos y fases | U5 | Johanna / Área TI | Corto (inmediato) |
-| 🟡 8 | Capacitar a Johanna en seguridad M365 | Todos | Área TI Unisabana | Corto (1 mes) |
-| 🟢 9 | Documentar proceso formal de transferencia con proveedor | U2, U3 | Johanna | Medio (2-3 meses) |
+| Alta 1 | Implementar SSO + MFA en SharePoint | U1, U6 | Área TI Unisabana | Corto (1-2 meses) |
+| Alta 2 | Configurar permisos RBAC granulares por programa | U1, U6 | Área TI Unisabana | Corto (1-2 meses) |
+| Alta  3 | Anonimizar datos antes de enviar al proveedor | U4 | Johanna / Área TI | Corto (1 mes) |
+| Alta  4 | Firmar contrato de confidencialidad con proveedor | U2, U4 | Johanna / Jurídica | Corto (1 mes) |
+| Medio 5 | Activar Microsoft Purview Audit (logs de acceso) | U3, U4, U6 | Área TI Unisabana | Medio (2-3 meses) |
+| Medio  6 | Implementar hash SHA-256 para transferencias | U2, U3 | Área TI / Johanna | Medio (2-3 meses) |
+| Medio  7 | Escalonar envíos de encuesta por grupos y fases | U5 | Johanna / Área TI | Corto (inmediato) |
+| Medio  8 | Capacitar a Johanna en seguridad M365 | Todos | Área TI Unisabana | Corto (1 mes) |
+| Bajo 9 | Documentar proceso formal de transferencia con proveedor | U2, U3 | Johanna | Medio (2-3 meses) |
  
 ---
 
