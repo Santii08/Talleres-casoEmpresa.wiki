@@ -231,7 +231,7 @@ El eslabón más débil ante un ataque informático es el ser humano. La concien
  
 ---
 
-## 8. Flujo de Seguridad del Proceso
+## 7. Flujo de Seguridad del Proceso
  
 El siguiente flujo representa el recorrido de los datos a través del proceso de gestión de encuestas, indicando en cada etapa las amenazas STRIDE asociadas y los controles de seguridad que deben aplicarse.
  
@@ -239,7 +239,7 @@ El siguiente flujo representa el recorrido de los datos a través del proceso de
  
 ---
  
-### 8.1 Justificación del Flujo de Seguridad
+### 7.1 Justificación del Flujo de Seguridad
  
 El flujo no es arbitrario — refleja directamente la estructura del proceso real levantado con Johanna y las amenazas identificadas en el análisis STRIDE. A continuación se explica por qué cada etapa queda ubicada donde está y por qué los controles se asignan en ese orden.
  
