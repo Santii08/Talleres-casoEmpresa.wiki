@@ -45,7 +45,7 @@ El análisis se realizó sobre el proceso real del cliente, identificando seis a
  
 **Impacto:** informes con datos falsificados generan decisiones académicas erróneas; un programa puede aparecer con percepción falsa; pérdida de integridad del proceso de acreditación.
  
-**Nivel de riesgo:** 🔴 **Alto** (Impacto: Media · Probabilidad: Alta)
+**Nivel de riesgo:** **Alto** (Impacto: Media · Probabilidad: Alta)
  
 **Controles existentes:** transferencia de archivos por email sin cifrado ni verificación de integridad.
  
@@ -64,7 +64,7 @@ El análisis se realizó sobre el proceso real del cliente, identificando seis a
  
 **Impacto:** disputas contractuales sin resolución, imposibilidad de demostrar la integridad del proceso ante la institución, decisiones académicas basadas en datos no verificados.
  
-**Nivel de riesgo:** 🟡 **Medio** (Impacto: Media · Probabilidad: Medio)
+**Nivel de riesgo:** **Medio** (Impacto: Media · Probabilidad: Medio)
  
 **Controles existentes:** correos informales como único registro de entrega; sin firmas digitales.
  
@@ -83,7 +83,7 @@ El análisis se realizó sobre el proceso real del cliente, identificando seis a
  
 **Impacto:** violación de la **Ley 1581 de 2012** de Protección de Datos Personales de Colombia, exposición de datos personales de la comunidad universitaria, posibles sanciones de la Superintendencia de Industria y Comercio (SIC).
  
-**Nivel de riesgo:** 🔴 **Alto** (Impacto: Alta · Probabilidad: Alta)
+**Nivel de riesgo:** **Alto** (Impacto: Alta · Probabilidad: Alta)
  
 **Controles existentes:** permisos de SharePoint configurados de forma general; sin política de retención ni eliminación con el proveedor.
  
@@ -103,7 +103,7 @@ El análisis se realizó sobre el proceso real del cliente, identificando seis a
  
 **Impacto:** tasa de respuesta inferior al objetivo del 95%, pérdida de datos de percepción y retrasos con consecuencias para la acreditación institucional.
  
-**Nivel de riesgo:** 🟡 **Medio** (Impacto: Media · Probabilidad: Medio)
+**Nivel de riesgo:** **Medio** (Impacto: Media · Probabilidad: Medio)
  
 **Controles existentes:** envío masivo sin escalonamiento; sin configuración de alertas de capacidad.
  
@@ -122,7 +122,7 @@ El análisis se realizó sobre el proceso real del cliente, identificando seis a
  
 **Impacto:** un director recibe información confidencial de otro programa, conflicto de intereses, violación de la política de confidencialidad institucional de Unisabana.
  
-**Nivel de riesgo:** 🟠 **Medio-Alto** (Impacto: Media · Probabilidad: Medio-Alto)
+**Nivel de riesgo:** **Medio-Alto** (Impacto: Media · Probabilidad: Medio-Alto)
  
 **Controles existentes:** roles en SharePoint configurados de forma básica sin separación granular por programa.
  
@@ -140,12 +140,12 @@ El análisis se realizó sobre el proceso real del cliente, identificando seis a
  
 | ID | Componente | Tipo STRIDE | Impacto | Probabilidad | Riesgo | Estado |
 |---|---|---|---|---|---|---|
-| U1 | SharePoint/OneDrive | Spoofing | Alta | Alta | 🔴 Alto | Pendiente |
-| U2 | Canal con Proveedor | Tampering | Media | Alta | 🔴 Alto | Pendiente |
-| U3 | Registro del Proceso | Repudiation | Media | Medio | 🟡 Medio | En análisis |
-| U4 | Repositorio Respuestas | Information Disclosure | Alta | Alta | 🔴 Alto | En análisis |
-| U5 | Microsoft Forms | Denial of Service | Media | Medio | 🟡 Medio | Pendiente |
-| U6 | Permisos SharePoint | Elevation of Privilege | Media | Medio-Alto | 🟠 Medio-Alto | Pendiente |
+| U1 | SharePoint/OneDrive | Spoofing | Alta | Alta |  Alto | Pendiente |
+| U2 | Canal con Proveedor | Tampering | Media | Alta |  Alto | Pendiente |
+| U3 | Registro del Proceso | Repudiation | Media | Medio | Medio | En análisis |
+| U4 | Repositorio Respuestas | Information Disclosure | Alta | Alta |  Alto | En análisis |
+| U5 | Microsoft Forms | Denial of Service | Media | Medio |  Medio | Pendiente |
+| U6 | Permisos SharePoint | Elevation of Privilege | Media | Medio-Alto |  Medio-Alto | Pendiente |
  
 **Amenazas críticas (riesgo alto):** U1, U2 y U4 requieren atención prioritaria inmediata.  
 **Amenazas de atención media:** U3, U5 y U6 deben abordarse en un segundo ciclo de mitigación.
