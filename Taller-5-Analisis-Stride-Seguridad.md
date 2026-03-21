@@ -16,7 +16,8 @@ El presente informe documenta el análisis de seguridad realizado sobre el proce
 El análisis se realizó sobre el proceso real del cliente, identificando seis amenazas concretas sobre los activos tecnológicos involucrados: el sistema de distribución de informes (SharePoint/OneDrive), el canal de transferencia con el proveedor externo, el registro del proceso, el repositorio de respuestas, el formulario Microsoft Forms y la gestión de permisos por programa. Adicionalmente, se presentan las buenas prácticas de seguridad aplicables al sector educativo colombiano.
  
 ---
- 
+[Analisis Stride Seguridad-Caso de cliente.xlsx](https://github.com/user-attachments/files/26153493/Analisis.Stride.Seguridad-Caso.de.cliente.xlsx)
+---
 ## 2. Análisis STRIDE — Amenazas Identificadas
  
 ### 2.1 U1 — Spoofing · Sistema de Distribución de Informes (SharePoint/OneDrive)
