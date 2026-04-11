@@ -6,11 +6,6 @@
 **Año:** 2025
  
 ---
-### Excel del caso
-
-[Unisabana_Checklist_Cumplimiento.xlsx](https://github.com/user-attachments/files/26643346/Unisabana_Checklist_Cumplimiento.xlsx)
-
----
 ## Contexto
  
 Este documento registra el desarrollo del Taller 6, cuyo objetivo es verificar los aspectos legales, normativos y de cumplimiento aplicables al proceso de gestión de encuestas académicas de la Universidad de La Sabana. La evaluación se realiza mediante checklists basadas en marcos normativos reconocidos, identificando brechas y formulando recomendaciones priorizadas.
@@ -50,7 +45,7 @@ Este documento registra el desarrollo del Taller 6, cuyo objetivo es verificar l
  
 ## Checklist de Cumplimiento Aplicado al Cliente Real
  
-*(Ver archivo adjunto: `Unisabana_Checklist_Cumplimiento.xlsx`)*
+## [Unisabana_Checklist_Cumplimiento.xlsx](https://github.com/user-attachments/files/26643346/Unisabana_Checklist_Cumplimiento.xlsx)
  
 El checklist evalúa 20 criterios distribuidos en 9 categorías. Cada criterio fue evaluado con base en el estado real del proceso, los hallazgos del diagnóstico técnico y el análisis STRIDE previo.
  
