@@ -79,7 +79,7 @@ Evaluación basada en Ley 1581 de 2012 (Habeas Data) e ISO/IEC 27001
  
 ## Análisis de Brechas Prioritarias
  
-### 🔴 Brechas de Prioridad Alta
+### Brechas de Prioridad Alta
  
 **1. Ausencia de aviso de privacidad y consentimiento explícito**
 Las encuestas se envían masivamente sin que el docente o estudiante otorgue consentimiento explícito previo ni sea informado sobre la finalidad del tratamiento de sus datos, incumpliendo el artículo 9 de la Ley 1581 de 2012. La recomendación es incorporar un aviso de privacidad con casilla de aceptación activa al inicio del formulario Microsoft Forms antes de que el usuario pueda responder.
@@ -96,14 +96,14 @@ Los archivos Excel con nombres y valoraciones de docentes se envían al proveedo
 **5. Sin plan de respuesta a incidentes**
 No existe un plan de respuesta ante incidentes de fuga de datos para este proceso, ni protocolo de notificación a la SIC ni a los titulares afectados. La recomendación es elaborar un plan con roles definidos, SLA de 72 horas para notificación y template de comunicación.
  
-### 🟡 Brechas de Prioridad Media
+### Brechas de Prioridad Media
  
 - Logs de auditoría de Microsoft Purview no están activados ni monitoreados.
 - Archivos transferidos al proveedor sin hash SHA-256 de verificación.
 - No existe política de retención ni proceso de borrado seguro de datos de encuestas.
 - Sin alertas automáticas ante accesos inusuales o comparticiones no autorizadas en SharePoint.
  
-### 🟢 Brechas de Prioridad Baja
+### Brechas de Prioridad Baja
  
 - No se ha verificado formalmente el nivel de adecuación de Microsoft 365 respecto al artículo 26 de la Ley 1581 sobre transferencia internacional de datos.
  
