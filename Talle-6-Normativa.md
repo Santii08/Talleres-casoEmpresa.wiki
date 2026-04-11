@@ -6,7 +6,7 @@
 **Año:** 2025
  
 ---
-*Excel del caso*  
+### Excel del caso
 
 [Unisabana_Checklist_Cumplimiento.xlsx](https://github.com/user-attachments/files/26643346/Unisabana_Checklist_Cumplimiento.xlsx)
 
