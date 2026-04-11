@@ -3,7 +3,6 @@
  
 **Curso:** AREM — Arquitectura Empresarial  
 **Universidad:** Universidad de La Sabana  
-**Año:** 2025
  
 ---
 ## Contexto
