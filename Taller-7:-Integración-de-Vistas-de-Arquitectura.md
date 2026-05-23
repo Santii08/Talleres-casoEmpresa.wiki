@@ -17,7 +17,7 @@ Las cinco vistas integradas son: **Negocio, Información, Aplicaciones, Infraest
 ## 2. Integración de Vistas: Cliente Real (Unisabana)
 ### 2.1 Vistas integradas
 
-<img width="1677" height="931" alt="Diagrama de arquitectura de OutSystems (1)" src="https://github.com/user-attachments/assets/c01f8eeb-c665-43aa-ac26-79c79e54ab74" />
+<img width="1754" height="890" alt="Diagrama de arquitectura de OutSystems (2)" src="https://github.com/user-attachments/assets/047c3f33-b607-42ab-9fcc-f0b11d942e42" />
 
 ### 2.2Cómo se conectan las vistas 
 #### tabla 1 (Contenido de cada capa)
