@@ -31,9 +31,9 @@ FarmApp es una cadena nacional de farmacias con e-commerce integrado a su red de
 |---|---|
 | **V1 · Negocio** | Contiene los procesos y capacidades que FarmApp ofrece al cliente y al negocio: Compra en línea, Prescripción médica, Despacho y entrega, Promociones personalizadas y Pago digital. Representa el QUÉ hace el negocio. |
 | **V2 · Información** | Contiene las entidades de datos que el negocio manipula: Cliente, Producto/Medicamento, Pedido, Descuento/Promoción, Historial de compra e Inventario. Representa el CON QUÉ datos opera el sistema. |
-| **V3 · Aplicaciones** | Contiene los sistemas de software que ejecutan los procesos: App móvil, Plataforma e-commerce (web), Sistema POS, CRM de clientes, Sistema de logística y Motor de recomendaciones. Representa el CÓMO se ejecutan los procesos. |
-| **V4 · Infraestructura** | Contiene los componentes físicos y cloud que soportan las aplicaciones: Servidores regionales, Nube híbrida (AWS/Azure), BD replicada multi-región, CDN para app/web y Red de entrega logística. Representa el DÓNDE corren las aplicaciones. |
-| **V5 · Seguridad** | Contiene los controles y marcos normativos que protegen el sistema: Control de acceso por rol, Cifrado de datos personales, Monitoreo de fraude, PCI-DSS, Ley 1581 y Habeas Data histórico de compra. Representa el BAJO QUÉ restricciones opera todo el sistema. |
+| **V3 · Aplicaciones** | Contiene los sistemas de software que ejecutan los procesos: App móvil, Plataforma e-commerce (web), Sistema POS(point of sale), CRM(gestor de relaciones con el cliente) de clientes, Sistema de logística y Motor de recomendaciones. Representa el CÓMO se ejecutan los procesos. |
+| **V4 · Infraestructura** | Contiene los componentes físicos y cloud que soportan las aplicaciones: Servidores regionales, Nube híbrida (AWS/Azure), BD replicada multi-región, CDN(content delivery network) para app/web y Red de entrega logística. Representa el DÓNDE corren las aplicaciones. |
+| **V5 · Seguridad** | Contiene los controles y marcos normativos que protegen el sistema: Control de acceso por rol, Cifrado de datos personales, Monitoreo de fraude, PCI-DSS(Estándar de Seguridad de Datos para la Industria de Tarjetas de Pago), Ley 1581(Ley colombiana de Protección de Datos Personales) y Habeas Data( garantiza a cada persona el control sobre su información personal) histórico de compra. Representa el BAJO QUÉ restricciones opera todo el sistema. |
 
 
 | Relación | Justificación |
