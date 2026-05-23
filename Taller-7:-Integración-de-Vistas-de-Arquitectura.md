@@ -3,7 +3,7 @@
  
 **Curso:** AREM — Arquitectura Empresarial  
 **Universidad:** Universidad de La Sabana  
-**Año:** 2025
+**Año:** 2026
  
 ---
  
@@ -11,7 +11,7 @@
  
 El presente documento integra todas las vistas arquitectónicas desarrolladas a lo largo del curso.
  
-Las cinco vistas integradas son: **Negocio, Información, Aplicaciones, Infraestructura y Seguridad**. Se identifican las vistas, se analizan y se clarifica su relación tanto para el cliente como en el escenario base de FarmApp.
+Las cinco vistas integradas son: **Negocio, Información, Aplicaciones, Infraestructura y Seguridad**. Se identifican las vistas, se analizan y se clarifica su relación para el cliente.
  
 ---
  
