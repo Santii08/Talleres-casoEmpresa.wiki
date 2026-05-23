@@ -14,38 +14,7 @@ El presente documento integra todas las vistas arquitectónicas desarrolladas a 
 Las cinco vistas integradas son: **Negocio, Información, Aplicaciones, Infraestructura y Seguridad**. Se identifican las vistas, se analizan y se clarifica su relación.
  
  
-## 2. Caso Base de Referencia: FarmApp
- 
-### 2.1 Descripción del sistema
- 
-FarmApp es una cadena nacional de farmacias con e-commerce integrado a su red de puntos físicos. La plataforma permite a los clientes realizar pedidos de medicamentos, consultar disponibilidad, recibir recomendaciones personalizadas y hacer pagos digitales. Internamente se sincronizan sistemas como el POS, el CRM, el inventario y el sistema de logística de entrega.
- 
-### 2.2 Vistas integradas de FarmApp
- 
-
-### 2.3 Cómo se conectan las vistas en FarmApp
-#### tabla 1 (Contenido de cada capa)
-| Capa | Contiene |
-|---|---|
-| **V1 · Negocio** | Contiene los procesos y capacidades que FarmApp ofrece al cliente y al negocio: Compra en línea, Prescripción médica, Despacho y entrega, Promociones personalizadas y Pago digital. Representa el QUÉ hace el negocio. |
-| **V2 · Información** | Contiene las entidades de datos que el negocio manipula: Cliente, Producto/Medicamento, Pedido, Descuento/Promoción, Historial de compra e Inventario. Representa el CON QUÉ datos opera el sistema. |
-| **V3 · Aplicaciones** | Contiene los sistemas de software que ejecutan los procesos: App móvil, Plataforma e-commerce (web), Sistema POS(point of sale), CRM(gestor de relaciones con el cliente) de clientes, Sistema de logística y Motor de recomendaciones. Representa el CÓMO se ejecutan los procesos. |
-| **V4 · Infraestructura** | Contiene los componentes físicos y cloud que soportan las aplicaciones: Servidores regionales, Nube híbrida (AWS/Azure), BD replicada multi-región, CDN(content delivery network) para app/web y Red de entrega logística. Representa el DÓNDE corren las aplicaciones. |
-| **V5 · Seguridad** | Contiene los controles y marcos normativos que protegen el sistema: Control de acceso por rol, Cifrado de datos personales, Monitoreo de fraude, PCI-DSS(Estándar de Seguridad de Datos para la Industria de Tarjetas de Pago), Ley 1581(Ley colombiana de Protección de Datos Personales) y Habeas Data( garantiza a cada persona el control sobre su información personal) histórico de compra. Representa el BAJO QUÉ restricciones opera todo el sistema. |
-
-#### tabla 2 ( Relaciones entre capas)
-| Relación | Justificación |
-|---|---|
-| **V1 → V2** | Los procesos de negocio generan y consumen entidades de datos. La compra en línea crea un Pedido; el despacho descuenta Inventario; las promociones leen el Historial de compra del Cliente. Sin las entidades de V2, los procesos de V1 no tienen materia prima sobre qué operar. |
-| **V2 → V1** | Las entidades de datos retroalimentan al negocio. El estado de un Pedido determina si el proceso de Despacho puede continuar; la disponibilidad en Inventario habilita o bloquea una Compra en línea; el Historial de compra activa el proceso de Promociones personalizadas. |
-| **V2 → V3** | Las aplicaciones son las responsables de persistir, consultar y transformar las entidades. El CRM es dueño de la entidad Cliente; el POS escribe en Inventario y Pedido; el Motor de recomendaciones lee Historial de compra para generar Descuentos. Sin las aplicaciones de V3, los datos de V2 no tienen sistema que los gestione. |
-| **V3 → V2** | Las aplicaciones escriben y actualizan las entidades de datos en tiempo real. La App móvil crea Pedidos; el POS actualiza Inventario tras cada venta física; el Motor de recomendaciones genera nuevas entidades de Descuento/Promoción. Las aplicaciones son la fuente de cambio sobre los datos. |
-| **V3 → V4** | Las aplicaciones requieren infraestructura para desplegarse y ejecutarse. La App móvil y el e-commerce se sirven desde el CDN y corren en la Nube híbrida; el POS opera en Servidores regionales; el CRM y el Motor de recomendaciones consumen la BD replicada multi-región. Sin V4, las aplicaciones de V3 no tienen dónde correr. |
-| **V4 → V3** | La infraestructura condiciona el comportamiento de las aplicaciones. La latencia de los Servidores regionales afecta la velocidad del POS; la disponibilidad de la BD replicada determina si el CRM puede consultar datos en tiempo real; el CDN define la experiencia de carga de la App móvil y el e-commerce. |
-| **V4 → V5** | La infraestructura expone superficies de ataque que deben ser cubiertas por controles de seguridad. La BD replicada multi-región expone datos personales que requieren cifrado; la Nube híbrida expone accesos que requieren control por rol; el CDN expone tráfico que debe ser monitoreado para detectar fraude. |
-| **V5 → V4** | Los controles de seguridad imponen configuraciones obligatorias sobre la infraestructura. PCI-DSS exige segmentación de red y logs de auditoría en servidores y nube; la Ley 1581 obliga a configurar políticas de retención y eliminación en la BD replicada; el Monitoreo de fraude despliega agentes WAF/SIEM dentro de la Nube híbrida y el CDN; el Cifrado de datos personales determina qué algoritmos y certificados se instalan en la infraestructura. |
- 
-## 3. Integración de Vistas: Cliente Real (Unisabana)
+## 2. Integración de Vistas: Cliente Real (Unisabana)
 
 #### tabla 1 (Contenido de cada capa)
 | Capa | Detalle |
@@ -70,13 +39,13 @@ FarmApp es una cadena nacional de farmacias con e-commerce integrado a su red de
 | **V4 → V5** | SharePoint como componente de infraestructura requiere RBAC granular (amenaza U6), MFA obligatorio (amenaza U1) y Purview Audit activo (amenaza U3). Los controles de seguridad se asignan a componentes de infraestructura específicos, no al sistema en abstracto. La infraestructura expone las superficies que la seguridad debe cubrir. |
 | **V5 → V1** | La Ley 1581 exige que el proceso de distribución incluya un aviso de privacidad y garantice que cada Director acceda únicamente a los datos de su programa. Los requisitos normativos de seguridad dan forma y restringen el diseño de los procesos de negocio, cerrando el ciclo entre todas las vistas. |
 
-### 3.1 Hallazgo transversal
+### 2.1 Hallazgo transversal
  
 La brecha más importante identificada al integrar las cinco vistas es que el proceso de negocio tiene pasos que no cuentan con soporte en la vista de aplicaciones, y que las aplicaciones no están integradas a nivel de infraestructura. Esta doble brecha es la causa raíz de todos los problemas identificados a lo largo del proyecto: ineficiencia operativa, amenazas de seguridad e incumplimiento normativo.
  
 ---
  
-## 4. Decisiones Arquitectónicas Clave
+## 3. Decisiones Arquitectónicas Clave
  
 | # | Decisión | Vistas afectadas | Justificación |
 |---|---|---|---|
@@ -89,41 +58,39 @@ La brecha más importante identificada al integrar las cinco vistas es que el pr
  
 ---
  
-## 5. Reflexión Crítica sobre la Coherencia de la Arquitectura
+## 4. Reflexión Crítica sobre la Coherencia de la Arquitectura
  
-### 5.1 Fortaleza — Las cinco vistas son coherentes entre sí
+### 4.1 Fortaleza — Las cinco vistas son coherentes entre sí
  
 Cada decisión tomada en una vista tiene correspondencia directa en las demás. El atributo Tipo en la vista de información responde al proceso de negocio. La amenaza U4 en seguridad surge directamente de la entidad Profesor en información. El cuello de botella CB-01 en infraestructura es consecuencia de que la aplicación del Proveedor no tiene la funcionalidad requerida por el proceso de negocio. No existen contradicciones entre capas: la arquitectura es interna y lógicamente consistente.
  
-### 5.2 Debilidad — La arquitectura AS-IS tiene una brecha sistémica
+### 4.2 Debilidad — La arquitectura AS-IS tiene una brecha sistémica
  
 La causa raíz de la mayoría de los problemas identificados (cinco cuellos de botella, seis debilidades técnicas, seis amenazas STRIDE y 14 criterios sin cumplir en Ley 1581) es una sola: las aplicaciones existentes no están integradas entre sí. La arquitectura fue construida por acumulación de herramientas disponibles, no por diseño deliberado. Esto es característico de procesos que surgieron como soluciones informales y nunca fueron formalizados como sistemas.
  
-### 5.3 Oportunidad — El TO-BE no requiere cambiar la tecnología, solo integrarla
+### 4.3 Oportunidad — El TO-BE no requiere cambiar la tecnología, solo integrarla
  
 La arquitectura objetivo no plantea reemplazar ninguna herramienta existente. Power BI, Power Automate, Azure AD y SharePoint ya forman parte del ecosistema Microsoft 365 que la universidad usa. La transformación es de configuración e integración, no de adquisición. Esto reduce significativamente el costo y el riesgo, y hace la solución especialmente viable para una institución educativa.
  
-### 5.4 Tensión no resuelta — Dependencia del Proveedor externo
+### 4.4 Tensión no resuelta — Dependencia del Proveedor externo
  
 La arquitectura TO-BE traslada la segmentación al Proveedor, lo que incrementa la dependencia en un sistema externo sobre el que la institución no tiene control total. Esta tensión entre eficiencia operativa y soberanía del dato no fue completamente resuelta y requiere un acuerdo contractual sólido que incluya garantías técnicas y de seguridad de la información como mitigación complementaria.
  
----
  
-## 6. Ejemplos Reales de Documentación de Vistas en Organizaciones Similares
+## 5. Ejemplos Reales de Documentación de Vistas en Organizaciones Similares
  
-### 6.1 TOGAF en universidades — Universidad de Stanford
+### 5.1 TOGAF en universidades — Universidad de Stanford
  
 Stanford aplica el marco TOGAF para documentar la arquitectura de su ecosistema tecnológico universitario. En su modelo, la vista de negocio incluye procesos académicos (matrícula, evaluación, graduación), la vista de información modela las entidades estudiante, curso, calificación y credencial, y la vista de aplicaciones describe el Student Information System (SIS) integrado con el Learning Management System (LMS). La lección aplicable al caso de Unisabana es que incluso procesos aparentemente simples como la distribución de informes se benefician de un modelo de datos formal que soporte la automatización.
  
-### 6.2 Arquitectura de datos en instituciones colombianas — MinTIC
+### 5.2 Arquitectura de datos en instituciones colombianas — MinTIC
  
 El Ministerio de TIC de Colombia, a través del Marco de Referencia de Arquitectura Empresarial para el sector público, establece que todas las entidades que recolectan datos personales deben documentar las vistas de información y seguridad de forma integrada. Este marco, aplicable indirectamente a universidades que reportan al Estado, exige que la vista de seguridad sea trazable hasta los datos personales identificados en la vista de información, exactamente la relación que se documentó entre la entidad Profesor (información) y la amenaza U4 (seguridad).
  
-### 6.3 Caso similar en sector educativo — Integración de LMS y CRM en universidades latinoamericanas
+### 5.3 Caso similar en sector educativo — Integración de LMS y CRM en universidades latinoamericanas
  
 Universidades como el Tecnológico de Monterrey han documentado la integración de su LMS (Blackboard/Canvas) con sistemas de CRM académico para el seguimiento de estudiantes. La lección más relevante para Unisabana es la estrategia de RLS (Row-Level Security) en dashboards de Power BI: asignar vistas personalizadas por coordinador académico es una práctica estándar en instituciones que han migrado de reportes Excel individuales a dashboards centralizados.
  
----
  
 ## Referencias
  
