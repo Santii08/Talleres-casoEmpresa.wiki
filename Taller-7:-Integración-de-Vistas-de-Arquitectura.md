@@ -9,9 +9,9 @@
  
 ## 1. Introducción
  
-El presente documento integra todas las vistas arquitectónicas desarrolladas a lo largo del curso en una narrativa coherente, identificando cómo se relacionan entre sí y cómo soportan los objetivos institucionales del cliente real: la Universidad de La Sabana y su proceso de gestión de encuestas académicas.
+El presente documento integra todas las vistas arquitectónicas desarrolladas a lo largo del curso.
  
-Las cinco vistas integradas son: **Negocio, Información, Aplicaciones, Infraestructura y Seguridad**. Cada vista fue desarrollada de forma independiente en talleres anteriores, y este taller demuestra cómo se articulan para producir una arquitectura coherente que da respuesta tanto al problema operativo (la ineficiencia del proceso manual) como al problema normativo (el incumplimiento de la Ley 1581 de 2012).
+Las cinco vistas integradas son: **Negocio, Información, Aplicaciones, Infraestructura y Seguridad**. Se identifican las vistas, se analizan y se clarifica su relación tanto para el cliente como en el escenario base de FarmApp.
  
 ---
  
@@ -23,21 +23,11 @@ FarmApp es una cadena nacional de farmacias con e-commerce integrado a su red de
  
 ### 2.2 Vistas integradas de FarmApp
  
-**Vista de Negocio:** procesos de compra en línea, prescripción médica, despacho y entrega, y gestión de promociones personalizadas.
- 
-**Vista de Información:** entidades clave como Cliente, Producto/Medicamento, Pedido, Descuento, Historial de compra e Inventario. Las relaciones reflejan que un cliente puede tener muchos pedidos y que cada pedido puede contener múltiples productos.
- 
-**Vista de Aplicaciones:** App móvil, plataforma e-commerce web, sistema POS en puntos físicos, CRM de clientes, sistema de logística de entrega y motor de recomendaciones personalizadas. Todas las aplicaciones están integradas a través de APIs.
- 
-**Vista de Infraestructura:** servidores regionales, nube híbrida (AWS / Azure), base de datos replicada multi-región para garantizar disponibilidad, CDN para la app y web, y red de entrega para logística.
- 
-**Vista de Seguridad:** control de accesos por rol (clientes, farmacéuticos, repartidores, administradores), cifrado de datos personales y financieros, monitoreo de fraude en pagos, cumplimiento PCI-DSS y Ley 1581.
- 
+
 ### 2.3 Cómo se conectan las vistas en FarmApp
  
-El proceso de compra (negocio) genera las entidades Pedido y Cliente (información), que son gestionadas por la app móvil y el e-commerce (aplicaciones), que corren sobre la nube híbrida con base de datos replicada (infraestructura), protegida con cifrado y monitoreo de fraude (seguridad). La coherencia de FarmApp radica en que cada capa da soporte explícito a la capa superior, sin brechas de integración.
- 
----
+
+
  
 ## 3. Integración de Vistas: Cliente Real (Unisabana)
  
