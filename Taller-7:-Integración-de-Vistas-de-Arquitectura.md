@@ -25,8 +25,7 @@ FarmApp es una cadena nacional de farmacias con e-commerce integrado a su red de
  
 
 ### 2.3 Cómo se conectan las vistas en FarmApp
- Vistas Arquitectónicas FarmApp
-## Tabla 1
+#### tabla 1 (Contenido de cada capa)
 | Capa | Contiene |
 |---|---|
 | **V1 · Negocio** | Contiene los procesos y capacidades que FarmApp ofrece al cliente y al negocio: Compra en línea, Prescripción médica, Despacho y entrega, Promociones personalizadas y Pago digital. Representa el QUÉ hace el negocio. |
@@ -35,7 +34,7 @@ FarmApp es una cadena nacional de farmacias con e-commerce integrado a su red de
 | **V4 · Infraestructura** | Contiene los componentes físicos y cloud que soportan las aplicaciones: Servidores regionales, Nube híbrida (AWS/Azure), BD replicada multi-región, CDN(content delivery network) para app/web y Red de entrega logística. Representa el DÓNDE corren las aplicaciones. |
 | **V5 · Seguridad** | Contiene los controles y marcos normativos que protegen el sistema: Control de acceso por rol, Cifrado de datos personales, Monitoreo de fraude, PCI-DSS(Estándar de Seguridad de Datos para la Industria de Tarjetas de Pago), Ley 1581(Ley colombiana de Protección de Datos Personales) y Habeas Data( garantiza a cada persona el control sobre su información personal) histórico de compra. Representa el BAJO QUÉ restricciones opera todo el sistema. |
 
-## Tabla 2
+#### tabla 2 ( Relaciones entre capas)
 | Relación | Justificación |
 |---|---|
 | **V1 → V2** | Los procesos de negocio generan y consumen entidades de datos. La compra en línea crea un Pedido; el despacho descuenta Inventario; las promociones leen el Historial de compra del Cliente. Sin las entidades de V2, los procesos de V1 no tienen materia prima sobre qué operar. |
@@ -49,8 +48,7 @@ FarmApp es una cadena nacional de farmacias con e-commerce integrado a su red de
  
 ## 3. Integración de Vistas: Cliente Real (Unisabana)
 
-## Tabla 1
-
+#### tabla 1 (Contenido de cada capa)
 | Capa | Detalle |
 |---|---|
 | **V1 · Negocio** | El proceso central es el ciclo de gestión de encuestas académicas: recolección de encuestas de percepción, distribución de informes personalizados por programa, seguimiento del estado de respuesta y envío de recordatorios a profesores. El objetivo estratégico es soportar la acreditación institucional. Los actores son: Proveedor (SaaS externo), Directiva/Johanna (coordinadora), Director de Programa (receptor) y Profesores de planta y cátedra (encuestados). El flujo AS-IS es: el Proveedor genera un reporte consolidado → Johanna lo recibe, filtra manualmente por programa, crea un Excel individual y lo envía → ciclo repetido N veces → el Director recibe su informe, sin cierre formal del proceso. Entregable: Diagrama de flujo con swimlanes en Draw.io (3 carriles: Proveedor, Directiva, Director de Programa). |
@@ -59,9 +57,9 @@ FarmApp es una cadena nacional de farmacias con e-commerce integrado a su red de
 | **V4 · Infraestructura** | La infraestructura es híbrida: el ecosistema Microsoft 365 corre en Azure (cloud), mientras que la base de datos del Proveedor es externa al control institucional. Esta división es el origen del cuello de botella CB-04 (sin integración entre sistemas), ya que la institución no puede automatizar flujos que involucren un sistema externo sin un acuerdo técnico con el proveedor. Los componentes clave son: plataforma SaaS del Proveedor, Microsoft 365 en Azure, Azure Active Directory para gestión de identidades, SharePoint/OneDrive para almacenamiento, y Power BI Service como componente TO-BE para la distribución automatizada. Entregable: Mapa de infraestructura tecnológica (fondo oscuro, 4 zonas: Proveedor, Directiva, Canal, Receptores). |
 | **V5 · Seguridad** | El análisis STRIDE identificó seis amenazas sobre el proceso. Las tres de riesgo alto (U1 Spoofing, U2 Tampering, U4 Information Disclosure) comparten la misma causa raíz: ausencia de controles de acceso adecuados y transferencias de datos por canales inseguros. El checklist de cumplimiento normativo (Ley 1581 de 2012 e ISO/IEC 27001) reveló que 14 de 20 criterios no se cumplen, con brechas críticas en consentimiento informado, derechos ARCO del titular y gestión de incidentes. Entregable: Análisis STRIDE (U1-U6) + Checklist de cumplimiento normativo (20 criterios) + Plan de acción priorizado. |
 
----
 
-## Tabla 2 
+#### tabla 2 ( Relaciones entre capas)
+
 
 | Relación | Justificación |
 |---|---|
