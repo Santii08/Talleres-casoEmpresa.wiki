@@ -11,9 +11,8 @@
  
 El presente documento integra todas las vistas arquitectónicas desarrolladas a lo largo del curso.
  
-Las cinco vistas integradas son: **Negocio, Información, Aplicaciones, Infraestructura y Seguridad**. Se identifican las vistas, se analizan y se clarifica su relación para el cliente.
+Las cinco vistas integradas son: **Negocio, Información, Aplicaciones, Infraestructura y Seguridad**. Se identifican las vistas, se analizan y se clarifica su relación.
  
----
  
 ## 2. Caso Base de Referencia: FarmApp
  
