@@ -15,7 +15,9 @@ Las cinco vistas integradas son: **Negocio, Información, Aplicaciones, Infraest
  
  
 ## 2. Integración de Vistas: Cliente Real (Unisabana)
+### 2.1 Vistas integradas
 
+### 2.2Cómo se conectan las vistas 
 #### tabla 1 (Contenido de cada capa)
 | Capa | Detalle |
 |---|---|
