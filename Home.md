@@ -8,7 +8,13 @@
 - Juan Pablo Aponte Veloza
 
 ---
+Anexo de los primeros talleres
 
+github.com/Juan-Pablo-Aponte/taller-1-BPMN/wiki/3.Informe-Explicativo-del-Caso-de-nuestro-cliente
+https://github.com/Santii08/-Taller-2-Modelo-de-Informaci-n-y-Diagrama-de-Contexto/wiki/2.Informe-del-Caso-cliente-‐-Desiciones
+
+
+---
 ## Introducción
 
 Este proyecto documenta el análisis y diagnóstico del sistema actual de gestión de encuestas académicas de la Universidad de La Sabana. El sistema no es una plataforma centralizada, sino un proceso híbrido que combina una plataforma SaaS del proveedor, Microsoft Excel, Teams y correo institucional, operados con alta intervención manual por parte de la Directiva.
