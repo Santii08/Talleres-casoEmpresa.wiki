@@ -11,6 +11,8 @@
 Anexo de los primeros talleres
 
 github.com/Juan-Pablo-Aponte/taller-1-BPMN/wiki/3.Informe-Explicativo-del-Caso-de-nuestro-cliente
+
+
 https://github.com/Santii08/-Taller-2-Modelo-de-Informaci-n-y-Diagrama-de-Contexto/wiki/2.Informe-del-Caso-cliente-‐-Desiciones
 
 
